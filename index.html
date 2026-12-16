@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>谷子的小站</title>
+  <meta name="description" content="谷子的个人主页，正在慢慢建设中。">
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: linear-gradient(135deg, #fff7e6 0%, #e8f6ff 55%, #f3eaff 100%);
+      color: #243044; padding: 24px;
+    }
+    main {
+      width: min(680px, 100%); text-align: center;
+      background: rgba(255,255,255,.78); border: 1px solid rgba(255,255,255,.9);
+      border-radius: 28px; padding: clamp(36px, 8vw, 72px) clamp(24px, 6vw, 56px);
+      box-shadow: 0 24px 70px rgba(60, 80, 140, .18); backdrop-filter: blur(14px);
+    }
+    .mark {
+      width: 76px; height: 76px; margin: 0 auto 22px; display: grid; place-items: center;
+      border-radius: 24px; font-size: 36px; font-weight: 800; color: #fff;
+      background: linear-gradient(135deg, #ff9f43, #7c5cff);
+    }
+    h1 { margin: 0 0 14px; font-size: clamp(34px, 7vw, 54px); letter-spacing: .02em; }
+    p { margin: 0 auto; max-width: 30em; font-size: clamp(16px, 3.6vw, 19px); line-height: 1.8; color: #526078; }
+    .domain {
+      display: inline-block; margin-top: 28px; padding: 9px 16px; border-radius: 999px;
+      background: #243044; color: #fff; font-size: 14px; letter-spacing: .04em;
+    }
+    footer { margin-top: 30px; font-size: 13px; color: #8490a6; }
+    @media (prefers-color-scheme: dark) {
+      body { background: linear-gradient(135deg, #171a26, #142033 55%, #211832); color: #eef2ff; }
+      main { background: rgba(24,29,44,.82); border-color: rgba(255,255,255,.12); }
+      p { color: #b8c2d8; }
+      .domain { background: #eef2ff; color: #243044; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark">谷</div>
+    <h1>你好，我是谷子</h1>
+    <p>欢迎来到我的小站。这里先放一盏灯，内容正在慢慢建设中，之后会把想分享的东西一点点搬进来。</p>
+    <span class="domain">guzi.loc.cc</span>
+    <footer>始于 2026 · 慢慢来，比较快</footer>
+  </main>
+</body>
+</html>
